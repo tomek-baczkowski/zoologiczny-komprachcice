@@ -1,0 +1,19 @@
+# zoologiczny.komprachcice.com – strona sklepu Zoologiczny Komprachcice
+
+Strona statyczna: HTML i CSS, bez bazy danych, bez skryptów, bez plików cookie.
+Brief i ustalenia: Notion → Komprachcice → Notatki i analizy → „Zoologiczny Komprachcice – brief strony”.
+
+| Plik / folder | Co tam jest |
+|---|---|
+| `dane/firma.mjs` | adres, telefon, godziny, dowóz, stopka – zmiana tu zmienia całą stronę i dane dla Google |
+| `dane/towary.mjs` | działy z towarami: nazwa, opis, zdjęcie |
+| `strony/glowna.mjs` | układ i teksty strony |
+| `lib/layout.mjs` | nagłówek HTML, dane strukturalne, stopka, pasek z przyciskami na telefonie |
+| `src/` | wygląd, czcionki, zdjęcia (WebP w dwóch rozmiarach), rysunki SVG |
+
+Budowanie: `node build.mjs`, wynik w `dist/`. Podgląd: `npm run podglad`.
+Publikacja: GitHub Pages po każdej zmianie w `main` (`.github/workflows/pages.yml`).
+
+**Podmiana zdjęcia:** zapisz WebP w proporcjach 4:3 jako `src/img/<nazwa>-480.webp` i `src/img/<nazwa>-960.webp`.
+
+Preparaty na pchły celowo nie są wymienione: najpierw trzeba sprawdzić zasady reklamy leków weterynaryjnych.

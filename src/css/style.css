@@ -1,0 +1,102 @@
+@font-face{font-family:"Young Serif";src:url(../fonts/young-serif-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Young Serif";src:url(../fonts/young-serif-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Mulish;src:url(../fonts/mulish-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Mulish;src:url(../fonts/mulish-latin-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+
+:root{--las:#2F4B3F;--szalwia:#7FA08E;--mgla:#E3ECDD;--papier:#FAFBF7;--zwierz:104px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--las);font:18px/1.6 Mulish,"Segoe UI",sans-serif;overflow-x:hidden}
+img,svg{display:block;max-width:100%;height:auto}
+h1,h2,h3,.logo{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:43px;line-height:1.08}
+h2{font-size:35px;line-height:1.12}
+h3{font-size:25px;line-height:1.2;margin-top:20px}
+p{margin:0;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.18em}
+a:hover{color:#55786A}
+:focus-visible{outline:3px solid var(--szalwia);outline-offset:3px}
+.wrap{max-width:1168px;margin-inline:auto;padding-inline:24px}
+.pomin{position:absolute;left:-999px;top:8px;z-index:9;background:#fff;padding:12px 18px;border-radius:12px}
+.pomin:focus{left:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:27px;border:1.5px solid var(--las);background:var(--las);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#3E6153;color:#fff}
+.btn-jasny{background:#fff;color:var(--las);border-color:#B9CBBB}
+.btn-jasny:hover{background:var(--mgla);color:var(--las)}
+.przyciski{display:flex;flex-wrap:wrap;gap:12px}
+
+.mgla{background:var(--mgla);overflow-x:clip}
+.fala{width:100%;height:72px;margin-bottom:-1px}
+.fala-jasna{fill:var(--papier)}.fala-mgla{fill:var(--mgla)}.fala-ciemna{fill:var(--las)}
+
+.naglowek{display:flex;justify-content:space-between;align-items:center;padding-top:22px}
+.logo{display:flex;align-items:center;gap:12px;font-size:23px;line-height:1.05}
+.znak{width:46px}
+.tel{display:none;align-items:center;min-height:48px;font-weight:700;font-size:20px;text-decoration:none}
+
+.hero,.dwie{display:grid;grid-template-columns:minmax(0,1fr);align-items:center}
+.hero{gap:24px 56px;padding-top:44px}
+.lead{margin:22px 0 30px;font-size:20px;line-height:1.55;max-width:40ch}
+.polka,.budynek{position:relative;margin-top:96px}
+.polka>img:not([class]){position:relative;width:100%;aspect-ratio:5/3;object-fit:cover;border-radius:34px}
+.na-polce{position:absolute;width:var(--zwierz);bottom:100%;margin-bottom:calc(var(--zwierz)*-.15)}
+.kot{left:5%}.pies{left:36%}.papuga{left:66%}
+.galazka-hero{position:absolute;width:23%;right:-7%;bottom:74%;rotate:16deg}
+
+.towary{padding-top:60px}
+.siatka{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:52px 32px}
+.z-goscem{margin-top:92px}
+.ramka{position:relative}
+.ramka>img:first-child{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px}
+.towar p{margin-top:6px;max-width:36ch}
+.gosc{position:absolute;bottom:100%;margin-bottom:-20px}
+.lewo{left:24px}.srodek{left:52%}.prawo{right:11%}
+.gosc.rybka{margin-bottom:14px}
+.poza-tym{margin-top:52px;font-size:20px;max-width:46ch}
+.towary+.fala{margin-top:72px}
+
+.dowoz{gap:40px 64px;padding-block:40px 30px}
+.dowoz p{margin-top:18px;max-width:44ch}
+.dostawczak{width:100%;max-width:500px}
+
+.ludzie{display:flex;flex-wrap:wrap;gap:28px 40px;align-items:center;padding-top:56px}
+.ludzie>div{flex:1 1 300px}
+.ludzie p{margin-top:12px;max-width:58ch}
+.portret{width:150px;height:150px;border-radius:50%;object-fit:cover}
+.galazka{display:none}
+
+.dojazd{gap:44px 64px;padding-block:72px 76px}
+.budynek>img:first-child{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:28px}
+dl{margin:22px 0 18px;font-size:20px;display:grid;gap:6px}
+dl div{display:grid;grid-template-columns:11em 1fr}
+dd{margin:0;font-weight:700}
+.dojazd p{max-width:46ch}
+.dojazd .przyciski{margin-top:24px}
+
+.stopka-tlo{background:var(--las);color:#EEF3EA;font-size:16px;padding:16px 0 116px}
+
+/* Telefon: przyciski zawsze pod kciukiem */
+.pasek{position:fixed;inset:auto 0 0;z-index:5;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--papier);border-top:1px solid #CFDCCB}
+.pasek .btn{padding:0 16px;font-size:16px;min-height:50px}
+.pasek .btn:first-child{flex:1}
+
+/* Te same przyciski są wtedy w pasku na dole */
+@media (max-width:619px){.przyciski{display:none}.lead{margin-bottom:0}}
+@media (min-width:620px){
+.siatka{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:140px}
+.z-goscem{margin-top:0}
+.galazka{display:block}
+}
+@media (min-width:960px){
+:root{--zwierz:178px}
+h1{font-size:60px}h2{font-size:46px}
+.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+.dwie{grid-template-columns:repeat(2,minmax(0,1fr))}
+.siatka{grid-template-columns:repeat(3,minmax(0,1fr))}
+.polka{margin-top:120px}
+.tel{display:inline-flex}
+.pasek{display:none}
+.stopka-tlo{padding-bottom:30px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
