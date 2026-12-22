@@ -17,6 +17,8 @@ concurrency:
 
 jobs:
   build:
+    # GitHub Pages działa tu dopiero, gdy repozytorium jest publiczne.
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
