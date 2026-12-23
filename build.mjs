@@ -1,12 +1,15 @@
 // Budowanie strony: node build.mjs  →  gotowe pliki w folderze dist/
-import { writeFileSync, rmSync, cpSync } from "node:fs";
+import { writeFileSync, rmSync, cpSync, mkdirSync } from "node:fs";
 import { firma } from "./dane/firma.mjs";
 import glowna from "./strony/glowna.mjs";
+import prywatnosc from "./strony/prywatnosc.mjs";
 
 const DIST = "dist";
 rmSync(DIST, { recursive: true, force: true });
 cpSync("src", DIST, { recursive: true });
 writeFileSync(`${DIST}/index.html`, glowna());
+mkdirSync(`${DIST}/prywatnosc`);
+writeFileSync(`${DIST}/prywatnosc/index.html`, prywatnosc());
 
 // 404 działa pod dowolnym adresem, więc nie korzysta z plików o ścieżkach względnych.
 writeFileSync(`${DIST}/404.html`, `<!doctype html>
@@ -19,6 +22,7 @@ const dzis = new Date().toISOString().slice(0, 10);
 writeFileSync(`${DIST}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${firma.domena}/</loc><lastmod>${dzis}</lastmod></url>
+  <url><loc>${firma.domena}/prywatnosc/</loc><lastmod>${dzis}</lastmod></url>
 </urlset>
 `);
 writeFileSync(`${DIST}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${firma.domena}/sitemap.xml\n`);
