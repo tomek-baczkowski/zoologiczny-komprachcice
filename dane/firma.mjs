@@ -17,6 +17,6 @@ export const firma = {
   dowoz: { km: 15, gratisOd: 200, koszt: 50 },
   od: "1989-04-10",
   ga4: "G-ELFMERHY36",
-  licznik: "", // adres /exec skryptu z licznik/Kod.gs; pusty = licznik wyłączony
+  licznik: "https://script.google.com/macros/s/AKfycby3HKIt4kCsuFbrnSt7vVLndFguhu38Rba-kV-N6vpvF-PtFVlDuGlvmdNhoIPwfHVA/exec", // adres /exec skryptu z licznik/Kod.gs; pusty = licznik wyłączony
   stopka: "PHU BAT Janusz Bączkowski, ul. Kościelna 2, 46-070 Komprachcice, NIP 754 040 00 95",
 };
