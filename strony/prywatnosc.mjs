@@ -23,13 +23,18 @@ export default () => strona({
 <p>Podstawą jest Twoja zgoda (art. 6 ust. 1 lit. a RODO i art. 399 Prawa komunikacji elektronicznej). Dane w Google Analytics przechowujemy 14 miesięcy. Google może przetwarzać je także w USA, na podstawie programu EU-US Data Privacy Framework.</p>
 <p>Bez zgody strona nie zapisuje plików cookie i nie łączy się z Google Analytics. Twój wybór zapamiętujemy w pamięci przeglądarki. Możesz go w każdej chwili zmienić: <a href="#" data-zgody>ustawienia statystyk</a>.</p>
 
+<h2>Anonimowy licznik ruchu</h2>
+<p>Niezależnie od zgody na Google Analytics na stronie działa prosty, własny licznik. Zapisuje, którą podstronę otwarto, skąd przyszło wejście (inna podstrona, adres serwisu z linkiem, oznaczenie linku z reklamy), kliknięcia w telefon oraz czas na stronie i jak daleko ją przewinięto.</p>
+<p>Licznik nie zapisuje plików cookie ani niczego w pamięci przeglądarki. W zapisanych danych nie ma adresu IP, rodzaju urządzenia ani identyfikatora osoby. Każde otwarcie podstrony ma losowy numer, który znika po jej zamknięciu, więc nie łączymy odwiedzin w historię jednej osoby.</p>
+<p>Dane trafiają do arkusza Google (Google Ireland Limited), który prowadzi osoba opiekująca się stroną, i służą wyłącznie do jej ulepszania. Przy wysyłaniu danych Google, jako dostawca serwera, otrzymuje adres IP tak jak przy każdym połączeniu w internecie; my go nie widzimy i nie zapisujemy.</p>
+
 <h2>Gdy do nas zadzwonisz</h2>
 <p>Dane, które podasz przez telefon, na przykład przy zamówieniu karmy albo dowozie, wykorzystujemy tylko do obsługi Twojej sprawy (art. 6 ust. 1 lit. b i f RODO).</p>
 
 <h2>Twoje prawa</h2>
 <p>Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia, prawo sprzeciwu oraz prawo wycofania zgody w każdej chwili. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa).</p>
 
-<p>Ostatnia aktualizacja: 23.12.2026</p>
+<p>Ostatnia aktualizacja: 24.12.2026</p>
 <p class="przyciski">${zadzwon}${trasa}</p>
 </main>`,
 });
